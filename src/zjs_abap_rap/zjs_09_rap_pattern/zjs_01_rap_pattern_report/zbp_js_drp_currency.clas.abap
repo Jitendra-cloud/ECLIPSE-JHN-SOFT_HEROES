@@ -1,0 +1,5 @@
+CLASS zbp_js_drp_currency DEFINITION PUBLIC ABSTRACT FINAL FOR BEHAVIOR OF zjs_r_drpcurrency.
+ENDCLASS.
+
+CLASS zbp_js_drp_currency IMPLEMENTATION.
+ENDCLASS.

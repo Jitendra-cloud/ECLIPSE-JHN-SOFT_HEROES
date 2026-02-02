@@ -1,0 +1,5 @@
+CLASS zbp_js_c_demo_language DEFINITION PUBLIC ABSTRACT FINAL FOR BEHAVIOR OF zjs_c_dmolanguage.
+ENDCLASS.
+
+CLASS zbp_js_c_demo_language IMPLEMENTATION.
+ENDCLASS.

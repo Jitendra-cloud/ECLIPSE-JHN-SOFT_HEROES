@@ -1,0 +1,5 @@
+CLASS zbp_js_demo_simple_gen1 DEFINITION PUBLIC ABSTRACT FINAL FOR BEHAVIOR OF zjs_r_dmogen1.
+ENDCLASS.
+
+CLASS zbp_js_demo_simple_gen1 IMPLEMENTATION.
+ENDCLASS.

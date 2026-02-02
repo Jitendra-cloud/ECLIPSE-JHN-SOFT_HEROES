@@ -1,0 +1,5 @@
+CLASS zbp_js_demo_tree_teamc DEFINITION PUBLIC ABSTRACT FINAL FOR BEHAVIOR OF zjs_c_dmotreeteam.
+ENDCLASS.
+
+CLASS zbp_js_demo_tree_teamc IMPLEMENTATION.
+ENDCLASS.

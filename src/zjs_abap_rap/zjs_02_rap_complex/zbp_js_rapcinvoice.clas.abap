@@ -1,0 +1,5 @@
+CLASS zbp_js_rapcinvoice DEFINITION PUBLIC ABSTRACT FINAL FOR BEHAVIOR OF zjs_r_rapcinvoice.
+ENDCLASS.
+
+CLASS zbp_js_rapcinvoice IMPLEMENTATION.
+ENDCLASS.

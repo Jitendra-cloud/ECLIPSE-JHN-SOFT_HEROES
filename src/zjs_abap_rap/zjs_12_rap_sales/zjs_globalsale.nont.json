@@ -1,0 +1,10 @@
+{
+  "formatVersion": "1",
+  "header": {
+    "description": "SAP Object Node Type ZJS_GLOBALSale",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "name": "ZJS_GLOBALSALE",
+  "sapObjectType": "ZJS_GlobalSale"
+}

@@ -1,0 +1,5 @@
+CLASS zbp_js_demo_unmanaged DEFINITION PUBLIC ABSTRACT FINAL FOR BEHAVIOR OF zjs_r_dmounmanaged.
+ENDCLASS.
+
+CLASS zbp_js_demo_unmanaged IMPLEMENTATION.
+ENDCLASS.

@@ -1,0 +1,3 @@
+FUNCTION-POOL ZJS_DEMO_FG_INTERFACE.        "MESSAGE-ID ..
+
+* INCLUDE LZJS_DEMO_FG_INTERFACED...         " Local class definition

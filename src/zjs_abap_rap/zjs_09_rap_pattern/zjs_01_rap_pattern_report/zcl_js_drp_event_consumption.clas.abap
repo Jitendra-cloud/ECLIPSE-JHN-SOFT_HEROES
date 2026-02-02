@@ -1,0 +1,10 @@
+CLASS zcl_js_drp_event_consumption DEFINITION
+  PUBLIC ABSTRACT FINAL
+  FOR EVENTS OF ZJS_R_DRPCurrency.
+
+  PUBLIC SECTION.
+ENDCLASS.
+
+
+CLASS zcl_js_drp_event_consumption IMPLEMENTATION.
+ENDCLASS.

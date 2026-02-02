@@ -1,0 +1,5 @@
+CLASS zbp_js_api_location DEFINITION PUBLIC ABSTRACT FINAL FOR BEHAVIOR OF zjs_r_apilocation.
+ENDCLASS.
+
+CLASS zbp_js_api_location IMPLEMENTATION.
+ENDCLASS.
