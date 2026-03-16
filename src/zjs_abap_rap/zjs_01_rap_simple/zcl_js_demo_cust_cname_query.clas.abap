@@ -32,6 +32,7 @@ ENDCLASS.
 
 CLASS ZCL_JS_DEMO_CUST_CNAME_QUERY IMPLEMENTATION.
 
+
   METHOD get_proxy.
     TRY.
         DATA(lo_destination) = cl_http_destination_provider=>create_by_cloud_destination(
@@ -50,6 +51,7 @@ CLASS ZCL_JS_DEMO_CUST_CNAME_QUERY IMPLEMENTATION.
       CATCH cx_root.
     ENDTRY.
   ENDMETHOD.
+
 
   METHOD if_rap_query_provider~select.
     " Read data from OData on-premise
@@ -70,6 +72,7 @@ CLASS ZCL_JS_DEMO_CUST_CNAME_QUERY IMPLEMENTATION.
       io_response->set_data( lt_result ).
     ENDIF.
   ENDMETHOD.
+
 
   METHOD read_data_by_request.
     DATA:
@@ -141,5 +144,4 @@ CLASS ZCL_JS_DEMO_CUST_CNAME_QUERY IMPLEMENTATION.
       CATCH cx_root.
     ENDTRY.
   ENDMETHOD.
-
 ENDCLASS.

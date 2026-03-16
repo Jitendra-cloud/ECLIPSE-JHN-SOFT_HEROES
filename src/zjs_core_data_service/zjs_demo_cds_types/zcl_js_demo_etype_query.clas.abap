@@ -7,7 +7,10 @@ CLASS zcl_js_demo_etype_query DEFINITION
 ENDCLASS.
 
 
-CLASS zcl_js_demo_etype_query IMPLEMENTATION.
+
+CLASS ZCL_JS_DEMO_ETYPE_QUERY IMPLEMENTATION.
+
+
   METHOD if_rap_query_provider~select.
   ENDMETHOD.
 ENDCLASS.

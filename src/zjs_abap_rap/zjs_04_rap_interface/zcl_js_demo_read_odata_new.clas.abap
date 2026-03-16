@@ -9,7 +9,7 @@ ENDCLASS.
 
 
 
-CLASS zcl_js_demo_read_odata_new IMPLEMENTATION.
+CLASS ZCL_JS_DEMO_READ_ODATA_NEW IMPLEMENTATION.
 
 
   METHOD if_oo_adt_classrun~main.

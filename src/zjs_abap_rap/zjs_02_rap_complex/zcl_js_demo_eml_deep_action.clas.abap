@@ -10,7 +10,10 @@ CLASS zcl_js_demo_eml_deep_action DEFINITION
 ENDCLASS.
 
 
-CLASS zcl_js_demo_eml_deep_action IMPLEMENTATION.
+
+CLASS ZCL_JS_DEMO_EML_DEEP_ACTION IMPLEMENTATION.
+
+
   METHOD if_oo_adt_classrun~main.
 *    DATA lt_document TYPE tt_document.
 *
@@ -50,5 +53,10 @@ CLASS zcl_js_demo_eml_deep_action IMPLEMENTATION.
            EXECUTE CreateMultipleInvoices FROM lt_document
            FAILED DATA(ls_failed_deep)
            REPORTED DATA(ls_reported_deep).
+
+*    MODIFY ENTITIES OF ZCJS_C_XL_USER  ""zcjs_i_xl_user
+*      ENTITY XLHead EXECUTE uploadExcelData FROM VALUE #( ( %is_draft    = '00'
+*                                                            %key-EndUser = 'CB9980001255'
+*                                                            %key-FileId  = 'CAA3373C00AD1FD0BB9212C1FA5DC3A3' ) )   .
   ENDMETHOD.
 ENDCLASS.

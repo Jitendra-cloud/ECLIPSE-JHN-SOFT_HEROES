@@ -15,7 +15,10 @@ CLASS zcl_js_demo_tile_query DEFINITION
 ENDCLASS.
 
 
-CLASS zcl_js_demo_tile_query IMPLEMENTATION.
+
+CLASS ZCL_JS_DEMO_TILE_QUERY IMPLEMENTATION.
+
+
   METHOD if_rap_query_provider~select.
     DATA tiles TYPE STANDARD TABLE OF ZJS_I_DMOCustomTile WITH EMPTY KEY.
 

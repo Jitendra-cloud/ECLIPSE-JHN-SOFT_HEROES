@@ -7,7 +7,10 @@ CLASS zcl_js_demo_cds_authority DEFINITION
 ENDCLASS.
 
 
-CLASS zcl_js_demo_cds_authority IMPLEMENTATION.
+
+CLASS ZCL_JS_DEMO_CDS_AUTHORITY IMPLEMENTATION.
+
+
   METHOD if_oo_adt_classrun~main.
     SELECT FROM ZJS_I_DMOAuthBase
       FIELDS Material, MaterialName, Description

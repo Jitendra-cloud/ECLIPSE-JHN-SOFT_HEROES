@@ -40,7 +40,7 @@ ENDCLASS.
 
 
 
-CLASS zcl_js_demo_odata_actions IMPLEMENTATION.
+CLASS ZCL_JS_DEMO_ODATA_ACTIONS IMPLEMENTATION.
 
 
   METHOD create_new_company.

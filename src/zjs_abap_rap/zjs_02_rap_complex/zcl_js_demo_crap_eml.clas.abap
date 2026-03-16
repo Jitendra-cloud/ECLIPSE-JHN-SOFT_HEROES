@@ -41,7 +41,10 @@ CLASS zcl_js_demo_crap_eml DEFINITION
 ENDCLASS.
 
 
-CLASS zcl_js_demo_crap_eml IMPLEMENTATION.
+
+CLASS ZCL_JS_DEMO_CRAP_EML IMPLEMENTATION.
+
+
   METHOD delete_data.
     DATA lt_filter TYPE STANDARD TABLE OF ZJS_R_RAPCInvoice WITH EMPTY KEY.
 

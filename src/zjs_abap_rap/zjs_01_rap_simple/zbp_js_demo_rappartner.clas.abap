@@ -1,4 +1,6 @@
 CLASS zbp_js_demo_rappartner DEFINITION PUBLIC ABSTRACT FINAL FOR BEHAVIOR OF zjs_i_rappartner.
+protected section.
+private section.
 ENDCLASS.
 
 

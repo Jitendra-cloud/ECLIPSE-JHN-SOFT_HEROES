@@ -19,7 +19,10 @@ CLASS zcl_js_api_target DEFINITION
 ENDCLASS.
 
 
-CLASS zcl_js_api_target IMPLEMENTATION.
+
+CLASS ZCL_JS_API_TARGET IMPLEMENTATION.
+
+
   METHOD if_oo_adt_classrun~main.
     DELETE FROM ZJS_api_target.
     COMMIT WORK.

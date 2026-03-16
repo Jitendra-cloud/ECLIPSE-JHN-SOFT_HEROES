@@ -12,7 +12,7 @@ ENDCLASS.
 
 
 
-CLASS zcl_js_demo_cds_exit IMPLEMENTATION.
+CLASS ZCL_JS_DEMO_CDS_EXIT IMPLEMENTATION.
 
 
   METHOD if_sadl_exit_calc_element_read~calculate.

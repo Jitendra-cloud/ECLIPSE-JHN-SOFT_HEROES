@@ -19,6 +19,8 @@ CLASS zcl_js_demo_adjust_data DEFINITION
       IMPORTING id_offset    TYPE int8
                 id_page_size TYPE int8
       CHANGING  ct_data      TYPE STANDARD TABLE.
+protected section.
+private section.
 ENDCLASS.
 
 

@@ -12,7 +12,7 @@ ENDCLASS.
 
 
 
-CLASS zcl_js_demo_rap_data_handler IMPLEMENTATION.
+CLASS ZCL_JS_DEMO_RAP_DATA_HANDLER IMPLEMENTATION.
 
 
   METHOD create_instance.

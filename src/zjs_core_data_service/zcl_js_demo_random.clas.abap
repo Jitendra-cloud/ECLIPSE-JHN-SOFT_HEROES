@@ -21,7 +21,10 @@ CLASS zcl_js_demo_random DEFINITION
 ENDCLASS.
 
 
-CLASS zcl_js_demo_random IMPLEMENTATION.
+
+CLASS ZCL_JS_DEMO_RANDOM IMPLEMENTATION.
+
+
   METHOD class_constructor.
     TRY.
         DATA(ld_date) = cl_abap_context_info=>get_system_date( ).
@@ -50,4 +53,3 @@ CLASS zcl_js_demo_random IMPLEMENTATION.
                                    high = md_to ).
   ENDMETHOD.
 ENDCLASS.
-

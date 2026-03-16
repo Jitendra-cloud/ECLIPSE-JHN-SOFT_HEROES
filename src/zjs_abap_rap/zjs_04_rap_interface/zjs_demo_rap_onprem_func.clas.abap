@@ -44,7 +44,7 @@ ENDCLASS.
 
 
 
-CLASS zjs_demo_rap_onprem_func IMPLEMENTATION.
+CLASS ZJS_DEMO_RAP_ONPREM_FUNC IMPLEMENTATION.
 
 
   METHOD constructor.

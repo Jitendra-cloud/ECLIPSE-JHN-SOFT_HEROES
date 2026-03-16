@@ -20,7 +20,10 @@ CLASS zcl_js_demo_custom_action_qry DEFINITION
 ENDCLASS.
 
 
-CLASS zcl_js_demo_custom_action_qry IMPLEMENTATION.
+
+CLASS ZCL_JS_DEMO_CUSTOM_ACTION_QRY IMPLEMENTATION.
+
+
   METHOD if_rap_query_provider~select.
     DATA result TYPE STANDARD TABLE OF ZJS_R_CusActEntityTP.
     DATA count  TYPE int8.

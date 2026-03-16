@@ -60,7 +60,7 @@ ENDCLASS.
 
 
 
-CLASS zcl_js_demo_google_integration IMPLEMENTATION.
+CLASS ZCL_JS_DEMO_GOOGLE_INTEGRATION IMPLEMENTATION.
 
 
   METHOD create_payload.

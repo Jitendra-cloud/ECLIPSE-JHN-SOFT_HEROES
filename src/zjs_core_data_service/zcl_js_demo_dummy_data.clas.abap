@@ -50,7 +50,7 @@ ENDCLASS.
 
 
 
-CLASS zcl_js_demo_dummy_data IMPLEMENTATION.
+CLASS ZCL_JS_DEMO_DUMMY_DATA IMPLEMENTATION.
 
 
   METHOD create_discount.

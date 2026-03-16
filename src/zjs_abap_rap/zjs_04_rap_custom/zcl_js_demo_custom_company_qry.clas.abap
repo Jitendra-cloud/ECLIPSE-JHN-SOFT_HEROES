@@ -7,7 +7,12 @@ CLASS zcl_js_demo_custom_company_qry DEFINITION
     INTERFACES if_rap_query_provider.
 
 *    CONSTANTS c_destination TYPE string                                         VALUE `<destination-service-id>`.
-    CONSTANTS c_destination TYPE rfcdest                                         VALUE  `fiori-advanced`.
+
+""""""""""""Self Testing'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+    CONSTANTS c_destination TYPE string                                         VALUE `Northwind_Odata_V2`.
+*    CONSTANTS c_destination TYPE rfcdest                                         VALUE  `fiori-advanced`.
+""""""""""""Self Testing'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
     CONSTANTS c_entity      TYPE /iwbep/if_cp_runtime_types=>ty_entity_set_name VALUE 'COMPANYNAMES'.
 
     CLASS-METHODS get_proxy
@@ -24,22 +29,22 @@ ENDCLASS.
 
 
 
-CLASS zcl_js_demo_custom_company_qry IMPLEMENTATION.
+CLASS ZCL_JS_DEMO_CUSTOM_COMPANY_QRY IMPLEMENTATION.
 
 
   METHOD get_proxy.
-    TRY.
+*    TRY.
 *        DATA(lo_destination) = cl_http_destination_provider=>create_by_cloud_destination(
 *            i_name       = c_destination
 *            i_authn_mode = if_a4c_cp_service=>user_propagation ).
 
-""Self R&D"""""""""""""""""
+*""Self R&D"""""""""""""""""
         DATA(lo_destination) = cl_http_destination_provider=>create_by_url( i_url = 'https://a2f99fa5trial-dev-fiori-advanced-no-auth-srv.cfapps.us10-001.hana.ondemand.com/processor/Travel' ).
-        DATA(lo_destination2) = cl_http_destination_provider=>create_by_url( i_url = 'https://a2f99fa5trial-dev-fiori-advanced-no-auth-srv.cfapps.us10-001.hana.ondemand.com/processor/Travel' ).
-""Self R&D"""""""""""""""""
+        DATA(lo_destination2) = cl_http_destination_provider=>create_by_url( i_url = 'https://sapes5.sapdevcenter.com' ).
+*""Self R&D"""""""""""""""""
 
-      CATCH cx_http_dest_provider_error.
-    ENDTRY.
+*      CATCH cx_http_dest_provider_error.
+*    ENDTRY.
 
     TRY.
         DATA(lo_client) = cl_web_http_client_manager=>create_by_http_destination( lo_destination ).
@@ -57,6 +62,7 @@ CLASS zcl_js_demo_custom_company_qry IMPLEMENTATION.
     ENDTRY.
 
   ENDMETHOD.
+
 
   METHOD if_rap_query_provider~select.
     DATA lt_result TYPE STANDARD TABLE OF ZJS_R_RAPCustomCompanyNames.

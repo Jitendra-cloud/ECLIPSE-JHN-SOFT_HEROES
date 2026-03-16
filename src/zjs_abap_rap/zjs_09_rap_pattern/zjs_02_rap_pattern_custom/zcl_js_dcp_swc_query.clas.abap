@@ -19,7 +19,10 @@ CLASS zcl_js_dcp_swc_query DEFINITION
 ENDCLASS.
 
 
-CLASS zcl_js_dcp_swc_query IMPLEMENTATION.
+
+CLASS ZCL_JS_DCP_SWC_QUERY IMPLEMENTATION.
+
+
   METHOD if_rap_query_provider~select.
     get_remote_data( EXPORTING request       = io_request
                      IMPORTING business_data = DATA(software_components)

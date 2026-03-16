@@ -15,7 +15,9 @@ ENDCLASS.
 
 
 
-CLASS zcl_js_demo_rebuild_intf_data IMPLEMENTATION.
+CLASS ZCL_JS_DEMO_REBUILD_INTF_DATA IMPLEMENTATION.
+
+
   METHOD if_oo_adt_classrun~main.
     zcl_js_demo_rebuild_intf_data=>rebuild_data( ).
   ENDMETHOD.

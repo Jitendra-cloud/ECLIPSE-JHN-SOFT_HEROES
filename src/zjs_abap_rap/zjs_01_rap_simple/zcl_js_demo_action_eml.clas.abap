@@ -12,7 +12,7 @@ ENDCLASS.
 
 
 
-CLASS zcl_js_demo_action_eml IMPLEMENTATION.
+CLASS ZCL_JS_DEMO_ACTION_EML IMPLEMENTATION.
 
 
   METHOD if_oo_adt_classrun~main.

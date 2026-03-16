@@ -4,10 +4,15 @@ CLASS zcl_js_demo_city_query DEFINITION
 
   PUBLIC SECTION.
     INTERFACES if_rap_query_provider.
+protected section.
+private section.
 ENDCLASS.
 
 
-CLASS zcl_js_demo_city_query IMPLEMENTATION.
+
+CLASS ZCL_JS_DEMO_CITY_QUERY IMPLEMENTATION.
+
+
   METHOD if_rap_query_provider~select.
     DATA lt_values TYPE STANDARD TABLE OF ZJS_I_RAPCityVH WITH EMPTY KEY.
     DATA ld_count  TYPE int8.
